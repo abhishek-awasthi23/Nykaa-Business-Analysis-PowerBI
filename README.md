@@ -112,7 +112,7 @@ Business Recommendations
 
 Dashboard Preview
 
-"Nykaa Power BI Dashboard" (Nykaa%20Dashboard%20Snapshot.jpg)
+![Nykaa Power BI Dashboard](Screenshot/Nykaa%20Dashboard%20Snapshot.jpg)
 
 
 Conclusion
